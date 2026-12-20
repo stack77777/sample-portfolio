@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 430" width="300" height="430" role="img" aria-label="Illustration of a smiling designer holding a tablet">
+  <!-- back hair -->
+  <g fill="#2b2b33">
+    <ellipse cx="150" cy="80" rx="64" ry="50" />
+    <circle cx="94" cy="88" r="20" />
+    <circle cx="206" cy="88" r="20" />
+    <circle cx="110" cy="56" r="20" />
+    <circle cx="150" cy="44" r="22" />
+    <circle cx="190" cy="56" r="20" />
+    <circle cx="90" cy="116" r="13" />
+    <circle cx="210" cy="116" r="13" />
+  </g>
+  <!-- shirt body -->
+  <path d="M52 430 C56 318 88 244 150 232 C212 244 244 318 248 430 Z" fill="#b9d2ee" />
+  <!-- shirt shading -->
+  <path d="M52 430 C56 340 76 280 112 250 C92 286 84 350 82 430 Z" fill="#a7c4e4" />
+  <path d="M248 430 C244 340 224 280 188 250 C208 286 216 350 218 430 Z" fill="#a7c4e4" />
+  <!-- neck -->
+  <path d="M128 168 h44 v46 c0 14 -44 14 -44 0 Z" fill="#d79f7b" />
+  <!-- collar -->
+  <path d="M150 250 L120 224 L134 214 L150 236 Z" fill="#d9e7f8" />
+  <path d="M150 250 L180 224 L166 214 L150 236 Z" fill="#d9e7f8" />
+  <!-- placket and buttons -->
+  <path d="M150 250 V430" stroke="#8fb0d6" stroke-width="2" />
+  <circle cx="150" cy="268" r="3.2" fill="#7d9fc6" />
+  <circle cx="150" cy="292" r="3.2" fill="#7d9fc6" />
+  <!-- ears -->
+  <circle cx="100" cy="126" r="9" fill="#e0a982" />
+  <circle cx="200" cy="126" r="9" fill="#e0a982" />
+  <!-- face -->
+  <ellipse cx="150" cy="120" rx="50" ry="60" fill="#eab692" />
+  <!-- front hair curls -->
+  <g fill="#2b2b33">
+    <circle cx="108" cy="74" r="17" />
+    <circle cx="128" cy="66" r="16" />
+    <circle cx="150" cy="62" r="17" />
+    <circle cx="172" cy="66" r="16" />
+    <circle cx="192" cy="74" r="17" />
+    <circle cx="100" cy="96" r="12" />
+    <circle cx="200" cy="96" r="12" />
+  </g>
+  <!-- eyebrows -->
+  <path d="M116 102 q12 -6 24 0" stroke="#2b2b33" stroke-width="4" stroke-linecap="round" fill="none" />
+  <path d="M160 102 q12 -6 24 0" stroke="#2b2b33" stroke-width="4" stroke-linecap="round" fill="none" />
+  <!-- glasses -->
+  <g stroke="#23232b" stroke-width="3.6" fill="rgba(255,255,255,0.22)">
+    <rect x="108" y="108" width="38" height="27" rx="9" />
+    <rect x="154" y="108" width="38" height="27" rx="9" />
+    <path d="M146 118 q4 -4 8 0" fill="none" />
+    <path d="M108 116 L100 120" fill="none" />
+    <path d="M192 116 L200 120" fill="none" />
+  </g>
+  <!-- eyes -->
+  <circle cx="127" cy="121" r="4.2" fill="#23232b" />
+  <circle cx="173" cy="121" r="4.2" fill="#23232b" />
+  <!-- nose -->
+  <path d="M150 126 q-5 10 3 12" stroke="#c98f6d" stroke-width="2.6" stroke-linecap="round" fill="none" />
+  <!-- smile -->
+  <path d="M132 146 q18 16 36 0 q-18 8 -36 0 Z" fill="#ffffff" />
+  <path d="M130 145 q20 20 40 0" stroke="#9c5643" stroke-width="3.2" stroke-linecap="round" fill="none" />
+  <!-- chin shade -->
+  <path d="M128 172 q22 8 44 0" stroke="#d79f7b" stroke-width="3" stroke-linecap="round" fill="none" />
+  <!-- forearms / sleeves -->
+  <path d="M58 430 C60 340 74 292 100 274 L124 296 C104 314 94 364 92 430 Z" fill="#a7c4e4" />
+  <path d="M242 430 C240 340 226 292 200 274 L176 296 C196 314 206 364 208 430 Z" fill="#a7c4e4" />
+  <!-- tablet -->
+  <g>
+    <rect x="104" y="306" width="92" height="64" rx="7" fill="#cfd5da" />
+    <rect x="110" y="312" width="80" height="52" rx="4" fill="#e8ecef" />
+    <circle cx="150" cy="364" r="2.6" fill="#b6bdc4" />
+  </g>
+  <!-- hands -->
+  <g fill="#eab692">
+    <path d="M104 322 q-14 2 -14 14 q0 10 12 12 l14 2 v-28 Z" />
+    <path d="M196 322 q14 2 14 14 q0 10 -12 12 l-14 2 v-28 Z" />
+  </g>
+  <g stroke="#d79f7b" stroke-width="2" stroke-linecap="round" fill="none">
+    <path d="M98 338 h8 M98 346 h8" />
+    <path d="M202 338 h-8 M202 346 h-8" />
+  </g>
+</svg>
